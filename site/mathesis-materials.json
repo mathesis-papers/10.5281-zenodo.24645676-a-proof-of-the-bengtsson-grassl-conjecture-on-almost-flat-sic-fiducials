@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "bengtsson-grassl-2025-almost-flat-sic-conjecture",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/bengtsson-grassl-2025-almost-flat-sic-conjecture",
-  "site_url": "https://papers.trureturing.org/bengtsson-grassl-2025-almost-flat-sic-conjecture/",
   "doi": "10.5281/zenodo.24645677",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/bengtsson-grassl-2025-almost-flat-sic-conjecture",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/bengtsson-grassl-2025-almost-flat-sic-conjecture/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "bengtsson-grassl-2025-almost-flat-sic-conjecture"
 }
