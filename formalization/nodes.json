@@ -1,0 +1,121 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:bengtsson-grassl-2025-almost-flat-sic-conjecture:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "d4a6bd75fd78850fed8cf60aebb6ce7fceffa2e1",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d4a6bd75fd78850fed8cf60aebb6ce7fceffa2e1/D5/S3/Quantum/Magic/BengtssonGrasslAlmostFlatSIC.lean#L310"
+      },
+      "lineage": "collected:bengtsson-grassl-2025-almost-flat-sic-conjecture:s1",
+      "macros": {
+        "\\ov": "\\langle #1,#2#3\\rangle"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bengtsson-grassl-2025-almost-flat-sic-conjecture",
+      "scope": "in_scope",
+      "statement": "If $d$ is odd, $v$ satisfies \\eqref{eq:ansatz}, and $v/\\sqrt L$ is a SIC\nfiducial, then for every $j\\ne0$ in $G$,\n\\begin{equation}\n \\ov{v}{X^{-2j}}{v}=C v_j^2,\n \\qquad\n \\ov{\\psi}{X^{-2j}}{\\psi}=\\frac{1}{s}\\frac{\\psi_j^2}{|\\psi_j|^2}.\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A proof of the Bengtsson–Grassl conjecture on almost-flat SIC fiducials",
+      "toolchain": null,
+      "version": 2,
+      "work": "bengtsson-grassl-2025-almost-flat-sic-conjecture"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:bengtsson-grassl-2025-almost-flat-sic-conjecture:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "d4a6bd75fd78850fed8cf60aebb6ce7fceffa2e1",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d4a6bd75fd78850fed8cf60aebb6ce7fceffa2e1/D5/S3/Quantum/Magic/BengtssonGrasslAlmostFlatSIC.lean#L310"
+      },
+      "lineage": "collected:bengtsson-grassl-2025-almost-flat-sic-conjecture:s2",
+      "macros": {
+        "\\ov": "\\langle #1,#2#3\\rangle"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bengtsson-grassl-2025-almost-flat-sic-conjecture",
+      "scope": "in_scope",
+      "statement": "In even dimension $d\\ge2$, no vector of the form \\eqref{eq:ansatz} is a\nWeyl--Heisenberg SIC fiducial after normalization in the cyclic coordinates\nabove.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A proof of the Bengtsson–Grassl conjecture on almost-flat SIC fiducials",
+      "toolchain": null,
+      "version": 2,
+      "work": "bengtsson-grassl-2025-almost-flat-sic-conjecture"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:bengtsson-grassl-2025-almost-flat-sic-conjecture:2:s3",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "d4a6bd75fd78850fed8cf60aebb6ce7fceffa2e1",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d4a6bd75fd78850fed8cf60aebb6ce7fceffa2e1/D5/S3/Quantum/Magic/BengtssonGrasslAlmostFlatSIC.lean#L310"
+      },
+      "lineage": "collected:bengtsson-grassl-2025-almost-flat-sic-conjecture:s3",
+      "macros": {
+        "\\ov": "\\langle #1,#2#3\\rangle"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bengtsson-grassl-2025-almost-flat-sic-conjecture",
+      "scope": "in_scope",
+      "statement": "Under these hypotheses,\n\\begin{equation}\n \\sum_{k\\ne0}|A_k-Cv_k^2|^2=P+2CQ.\n\\end{equation}\nIn particular, $P\\le0$ and $Q\\le0$ suffice for the $X$-overlap equation.\nIf $|E_a(b)|\\le\\varepsilon$ for all $a\\ne0$ and all $b$, then\n\\begin{equation}\n \\frac1{d-1}\\sum_{k\\ne0}|A_k-Cv_k^2|^2\\le(1+2C)\\varepsilon.\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A proof of the Bengtsson–Grassl conjecture on almost-flat SIC fiducials",
+      "toolchain": null,
+      "version": 2,
+      "work": "bengtsson-grassl-2025-almost-flat-sic-conjecture"
+    }
+  ]
+}

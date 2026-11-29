@@ -1,0 +1,15 @@
+{
+  "id": "bengtsson-grassl-2025-almost-flat-sic-conjecture",
+  "revision": 2,
+  "problem_ids": ["bengtsson-grassl-2025-almost-flat-sic-conjecture"],
+  "topic": "The X-overlap equation for almost-flat cyclic Weyl–Heisenberg SIC fiducials",
+  "title": "A proof of the Bengtsson–Grassl conjecture on almost-flat SIC fiducials",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We prove Bengtsson and Grassl's conjecture (arXiv:2512.13201v1, §1, equations (7)–(8)) that the X-overlap equation holds for every almost-flat Weyl–Heisenberg SIC fiducial in odd dimension. A Fourier identity and the reflection symmetry give an aggregate overlap sum that attains its termwise upper bound. Without assuming SIC, we express the total squared error in the X-overlap equation as two scalar summaries of the squared Weyl overlaps. This gives a weaker sufficient condition and a quantitative bound for the same equation.",
+  "summary": "The Lean declaration BengtssonGrasslAlmostFlatSIC.result proves the unnormalized odd-dimensional X-overlap identity. The note gives written proofs of the normalized displacement sum, the even-dimensional cyclic obstruction, and the squared-error identity and bound without the SIC hypothesis.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/d4a6bd75fd78850fed8cf60aebb6ce7fceffa2e1/D5/S3/Quantum/Magic/BengtssonGrasslAlmostFlatSIC.lean#L310"
+}
